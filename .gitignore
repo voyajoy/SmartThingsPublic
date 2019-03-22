@@ -21,3 +21,5 @@
 
 # Build files
 /build
+config.bat
+node_modules
